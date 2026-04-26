@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>تفاصيل الدورة</title>
+    <link rel="stylesheet" href="style3.css">
+    <style>
+        .details-container {
+            display: flex;
+            gap: 30px;
+            padding: 50px;
+            flex-wrap: wrap;
+        }
+
+        .video-part {
+            flex: 2;
+            min-width: 300px;
+        }
+
+        .info-part {
+            flex: 1;
+            min-width: 250px;
+            background: #f4f4f4;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        video {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        input,
+        button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background: #ff4d6d;
+            color: white;
+            cursor: pointer;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="details-container">
+
+        <div class="video-part">
+            <video controls>
+                <source src="alo.video.mp4">
+            </video>
+        </div>
+
+
+        <div class="info-part">
+            <h2>اسم الدورة التعليمية</h2>
+            <p>هنا نكتب وصفاً بسيطاً ومختصراً عن محتوى الدورة وماذا سيتعلم الطالب.</p>
+            <hr>
+            <h3>سجل الآن</h3>
+            <form>
+                <input type="text" placeholder="الاسم">
+                <input type="email" placeholder="البريد الإلكتروني">
+                <button type="submit">إرسال الطلب</button>
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>

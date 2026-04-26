@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>تفاصيل الدورة</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+
+    <div class="details-wrapper">
+        <div class="video-section">
+           
+            <video id="mainVideo" controls width="100%">
+                <source id="videoSource" src="html.video.mp4" type="video/mp4">
+            </video>
+            
+            <div class="course-info-text">
+                <h2 >دورة html</h2>
+                <p id="courseDesc">يهدف إلى تعليم أساسيات تصميم وبناء صفحات الويب باستخدام لغة ترميز النصوص التشعبية HTML، وهي اللبنة الأولى </p>
+                
+                <div class="info-grid">
+                    <div class="info-item"><strong> المحاضر:</strong> <span id="doctorName"></span></div>
+                    <div class="info-item"><strong> المدة:</strong> <span>60 - 90 دقيقة</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-section">
+            <h3>سجل بياناتك الآن</h3>
+            <form>
+                <input type="text" placeholder="الاسم الكامل" required>
+                <input type="tel" placeholder="رقم الجوال" required>
+                <button type="submit" class="btn-submit">تأكيد التسجيل</button>
+            </form>
+            <div style="margin-top: 20px;"><a href="index3.html">← العودة للدورات</a></div>
+        </div>
+    </div>
+
+    <script>
+        const params = new URLSearchParams(window.location.search);
+        const course = params.get('course');
+
+        const data = {
+            'computer': { title: 'الحاسب الشامل', doctor: 'د. أحمد علي', video: 'aio.video.mp4' },
+            'html': { title: 'دورة HTML', doctor: 'مهندس خالد محمد', video: 'html.video.mp4' },
+            'css': { title: 'دورة CSS', doctor: 'أ. سارة فهد', video: 'css.video.mp4' },
+            'java': { title: 'دورة Java', doctor: 'د. عمر سليمان', video: 'java.video.mp4' },
+            'photoshop': { title: 'دورة Photoshop', doctor: 'المصمم ياسر إبراهيم', video: 'photoshop.video.mp4' }
+        };
+
+        if (data[course]) {
+            document.getElementById('courseTitle').innerText = data[course].title;
+            document.getElementById('doctorName').innerText = data[course].doctor;
+            document.getElementById('videoSource').src = data[course].video;
+            document.getElementById('mainVideo').load(); 
+        }
+    </script>
+</body>
+</html>
