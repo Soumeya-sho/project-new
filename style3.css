@@ -128,30 +128,63 @@ header p {
 }
 
 .video-section {
-    flex: 1.6;
+    flex: 50px;
 }
 
 .video-section video {
-    width: 100%;
+    width: 50%;
     border-radius: 20px;
     box-shadow: 0 10px 20px rgba(0,0,0,0.1);
     background: #000;
 }
 
-.form-section {
-    flex: 1;
-    background: #f6cac2;
-    padding: 30px;
-    border-radius: 25px;
-    border: 1px solid #df7d6c;
+
+form input[type="text"], 
+form input[type="email"], 
+form textarea {
+    width: 100%; 
+    padding: 12px 15px;
+    margin: 10px 0 20px 0; 
+    border: 1px solid #ddd;
+    border-radius: 8px; 
+    background-color: #f9f9f9;
+    font-family: 'Cairo', sans-serif; 
+    transition: all 0.3s ease; 
+    box-sizing: border-box; 
 }
+
+
+form input:focus {
+    outline: none;
+    border-color: var(--accent-color); 
+    box-shadow: 0 0 5px rgba(242, 149, 126, 0.3); 
+}
+
+
+form button {
+    width: 100%;
+    padding: 12px;
+    background: var(--primary-gradient); 
+    color: solid #ebeff7;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: opacity 0.3s;
+}
+
+form button:hover {
+    opacity: 0.9; 
+}
+
+
 
 
 input {
     width: 100%;
     padding: 14px;
     margin: 12px 0;
-    border: 2px solid #6294c5;
+    border: 2px solid #ebeff7;
     border-radius: 12px;
     font-family: 'Cairo', sans-serif;
     transition: 0.3s;
@@ -161,10 +194,11 @@ input:focus {
     border-color: var(--accent-color);
     outline: none;
     box-shadow: 0 0 0 4px rgba(255, 126, 95, 0.1);
+    box-sizing: border-box;
 }
 
 .btn, .btn-submit {
-    background: linear-gradient(135deg, #ba5339 0%, #eeab78 100%);
+    background: linear-gradient(135deg, #efc0b4 0%, #e7c3a7 100%);
     color: var(--white);
     text-decoration: none;
     padding: 15px 25px;
@@ -175,12 +209,12 @@ input:focus {
     cursor: pointer;
     transition: 0.3s;
     text-align: center;
-    box-shadow: 0 10px 20px rgba(255, 126, 95, 0.3);
+    box-shadow: 0 10px 20px rgba(241, 168, 150, 0.3);
 }
 
 .btn:hover, .btn-submit:hover {
     transform: scale(1.03);
-    box-shadow: 0 15px 25px rgba(255, 126, 95, 0.4);
+    box-shadow: 0 15px 25px rgba(249, 187, 171, 0.4);
 }
 
 
@@ -192,3 +226,38 @@ input:focus {
     }
     header h1 { font-size: 1.8rem; }
 }
+
+
+.payment-section {
+    display: block !important;
+    clear: both !important;
+    margin: 50px auto !important;
+    padding: 20px !important;
+    background-color: #ffffff !important;
+    border: 1px solid #fbfbfb !important;
+    text-align: center !important;
+    width: 80% !important;
+    border-radius: 10px !important;
+}
+
+.payment-section p {
+    font-size: 16px !important;
+    margin: 10px 0 !important;
+}
+
+
+.main-footer p {
+    font-size: 28px !important; 
+    font-weight: 800 !important;
+    color: #3b0afe !important;
+    text-align: center !important;
+    margin-top: 30px !important;
+    display: block !important;
+}
+
+.footer-links a {
+    font-size: 18px !important;
+    color: var(--accent-color) !important;
+    margin: 0 10px !important;
+}
+
